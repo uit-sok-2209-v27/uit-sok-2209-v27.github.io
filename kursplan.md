@@ -14,7 +14,7 @@
 |01.02. | 5 | Litteratursøk, akademisk redelighet | Anna Karpova, UB  <br> <!-- [Notater](/30.01.25_BED-2209 & SOK-2209_Akademisk_dannelse_og_litteratursøk.pptx)-->|
 |10.02.| 6 | Statistikk - noen tips til estimering         | [Forelesningsnotater og fiktiv datamateriale](assets/Statistikk_v26_pres_2026.02.04.qmd)   |
 |11.02. | 7 | Verksted om litteratursøk |Anna Karpova, UB |
-|**18.05.** | Frist | Innlevering av bacheloroppgaven   | <!--[Wiseflow](https://europe.wiseflow.net/login){:target="blank"} innen kl 14.00 -->  |
+|**18.05.** | Frist | Innlevering av bacheloroppgaven   | [Wiseflow](https://europe.wiseflow.net/login){:target="blank"} innen kl 14.00  |
 |**Uke 22/23** | Eksamen | Muntlig eksamen   | Detaljer kommer  |
 
 
